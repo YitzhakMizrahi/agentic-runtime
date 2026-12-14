@@ -8,6 +8,10 @@ Inspired by the idea of **OS-level AI systems** explored in the film *Her*, Agen
 
 Rather than building a single assistant, this project explores what it takes to build the **runtime layer for intelligent software systems**.
 
+> **Never hardcode what AI can reason about.**
+
+That one line is the project's north star. The full design philosophy is in [PHILOSOPHY.md](PHILOSOPHY.md).
+
 ---
 
 # Why This Project Exists
@@ -132,13 +136,3 @@ These checks are enforced through a Git pre-commit hook.
 Agentic Runtime is an **early-stage experimental runtime** exploring the foundations of agent execution systems.
 
 The architecture may evolve as the project matures.
-
----
-
-# Philosophy
-
-The guiding principle of the project is:
-
-> **Never hardcode what AI can reason about.**
-
-See `PHILOSOPHY.md` for the full design philosophy.
